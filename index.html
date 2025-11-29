@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="captcha.css">
+</head>
+<body>
+    <div class="container">
+        <h2>Captcha Generate</h2>
+        <div class="p" id="ans"></div>
+        <div class="b">
+            <input type="text" id="input" placeholder="Enter Captcha Here">
+        </div>
+        <br>
+        <div class="b">
+            <button id="reload" onclick="Check()">Check</button>
+            <button id="submit" onclick="generate()">Generate</button>
+        </div>
+    </div>
+    <script src="captcha.js"></script>
+</body>
+</html>
